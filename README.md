@@ -2,6 +2,10 @@
 
 # Laravel Go NPM Readme
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-npm-readme?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-npm-readme/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-npm-readme/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-npm-readme/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-npm-readme?style=flat-square)](LICENSE.md)
+
 Fetch an npm package README from the registry and render it to HTML in [Laravel for Go](https://go.laravel.com). READMEs are cached per package, missing ones too; registry outages are not cached.
 
 Go port of [jeffersongoncalves/laravel-npm-readme](https://github.com/jeffersongoncalves/laravel-npm-readme). Markdown renders with [goldmark](https://github.com/yuin/goldmark) (GFM + footnotes).
